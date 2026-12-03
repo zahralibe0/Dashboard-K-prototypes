@@ -7,7 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/10fmrX_TrSBggrzNzS2_H0GKfumAMMedV
 """
 
-!pip install kmodes
 
 import pandas as pd
 from kmodes.kprototypes import KPrototypes
